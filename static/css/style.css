@@ -1,0 +1,42 @@
+/* ---  model-car --- */
+
+.model-car-name {
+    background-color: #f0f0f0;
+    border: 3px solid black;
+    display: inline-block;
+}
+
+.model-car-info {
+    background-color: #7888e6;
+}
+
+
+.model-car {
+    border: 1px solid #ccc;
+    padding: 16px;
+    margin: 16px 0;
+}
+
+.model-car img {
+    max-width: 100%;
+    height: auto;
+}
+
+.model-car-info {
+    margin-top: 8px;
+}
+
+.rent-button,
+.buy-button {
+    margin-right: 8px;
+}
+
+.buy-button {
+    background-color: green;
+    color: white;
+}
+
+.rent-button {
+    background-color: blue;
+    color: white;
+}
