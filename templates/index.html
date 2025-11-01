@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header>
+        <h1> оренда або покупка машин</h1>
+    </header>
+
+    <main>
+        {% for car in cars %}
+        <section class="model-car">
+            <div class="model-car-name">
+                <img src="{{ url_for('static', filename='foto/')}}{{car.image}}" class="openedPictureImd">
+                <div class="model-car-info">
+
+                    <h2 class="car-name"></h2>
+                    <h2 class="model-car-name">{{car.name}}</h2>
+                    <p class="model-car-description">{{car.rent_price}}</p>
+                    <p class="model-car-price">{{car.buy_price}}</p>
+                    <div class="button-css">
+                        <a href="buy.html"><button class="rent-button">Орендувати</button></a>
+                        <button class="buy-button">Купити</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="model-car-text">
+                <p>{{car.car_text}}</p>
+            </div>
+        </section>
+        {% endfor %}
+    </main>
+
+
+<!--
+
+    <section class="model-car">
+        <div class="model-car-name">
+            <img src="../foto/2.jpg" class="openedPictureImd">
+            <div class="model-car-info">
+                <h2 class="car-name">corvette</h2>
+                <h2 class="model-car-name">stg</h2>
+                <p class="model-car-description">6000 / 30day</p>
+                <p class="model-car-price">25000</p>
+                <button class="rent-button">Орендувати</button>
+                <button class="buy-button">Купити</button>
+            </div>
+        </div>
+        <div class="model-car-text">
+            <p>text text text text text text </p>
+        </div>
+
+    </section>
+
+    <section class="model-car">
+        <div class="model-car-name">
+            <img src="../foto/3.jpg" class="openedPictureImd">
+            <div class="model-car-info">
+                <h2 class="car-name">dodge</h2>
+                <h2 class="model-car-name">d4</h2>
+                <p class="model-car-description">6200 / 30day</p>
+                <p class="model-car-price">32000</p>
+                <button class="rent-button">Орендувати</button>
+                <button class="buy-button">Купити</button>
+            </div>
+        </div>
+        <div class="model-car-text">
+            <p>text text text text text text </p>
+        </div>
+
+    </section>
+
+    <section class="model-car">
+        <div class="model-car-name">
+            <img src="../foto/4.jpg" class="openedPictureImd">
+            <div class="model-car-info">
+                <h2 class="car-name">lamborg</h2>
+                <h2 class="model-car-name">l8</h2>
+                <p class="model-car-description">4000 / 30day</p>
+                <p class="model-car-price">15000</p>
+                <button class="rent-button">Орендувати</button>
+                <button class="buy-button">Купити</button>
+            </div>
+        </div>
+        <div class="model-car-text">
+            <p>text text text text text text </p>
+        </div>
+
+    </section>
+-->
+
+
+    <footer>
+        <div>
+            <h3>информація про нас</h3>
+            <p>text text text text text text text text text text
+                text text text text text text text text text text</p>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="../static/js/car.js"></script>
+</body>
+
+</html>

@@ -58,6 +58,9 @@ const carData = [
 
 ];
 
+const modeLEL = document.querySelector('.model');
+
+textContent = carData.price;
 
 
 
@@ -66,7 +69,7 @@ function CreateCarCard(carData) {
     carCard.className = 'car-card';
     carCard.dataset.carId = carData.id;
 
-    const badge = carCard.type === 'rent' ?
+    const badge = carCard.type === 'rent' ? 
         '<span class="badge rent-badge">For Rent</span>' :
         '<span class="badge sale-badge">For Sale</span>';
 
@@ -90,6 +93,8 @@ function CreateCarCard(carData) {
     }
     `;
     return carCard;
+
+
 }
 
 function filterCarsByType(carData, type) {

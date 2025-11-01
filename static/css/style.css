@@ -40,3 +40,27 @@
     background-color: blue;
     color: white;
 }
+
+body{
+    background-color: rgb(44, 116, 60);
+}
+
+.model-car{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.model-car-text{
+    color: rgb(255, 255, 255);
+    border: 2px solid rgb(0, 0, 0);
+    display: inline-block;
+    inline-size: 60%;
+    text-align: center;
+    font-size: 18px;
+}
+.button-css{
+    display: relative;
+}
+
+
+
